@@ -1,0 +1,12 @@
+#include <stdio.h>
+int main()
+{
+	int A,B;
+	A=1;
+	while(A<13){
+		B=A*2;
+		printf("2*%d=%d\n",A,B);
+		A++;
+	}
+	return 0;
+}

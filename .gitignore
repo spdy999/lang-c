@@ -1,0 +1,21 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# C / C++
+*.o
+*.obj
+*.exe
+bin/
+obj/
